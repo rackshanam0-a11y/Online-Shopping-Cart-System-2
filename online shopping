@@ -1,0 +1,48 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int choice, quantity;
+    float total = 0;
+
+    do {
+        cout << "\n--- Online Shopping Cart ---\n";
+        cout << "1. Product 1 - Rs.100\n";
+        cout << "2. Product 2 - Rs.200\n";
+        cout << "3. Product 3 - Rs.300\n";
+        cout << "4. Checkout\n";
+        cout << "Enter your choice: ";
+        cin >> choice;
+
+        switch(choice) {
+            case 1:
+                cout << "Enter quantity: ";
+                cin >> quantity;
+                total += 100 * quantity;
+                break;
+
+            case 2:
+                cout << "Enter quantity: ";
+                cin >> quantity;
+                total += 200 * quantity;
+                break;
+
+            case 3:
+                cout << "Enter quantity: ";
+                cin >> quantity;
+                total += 300 * quantity;
+                break;
+
+            case 4:
+                cout << "\nTotal Amount = Rs." << total << endl;
+                cout << "Thank you for shopping!\n";
+                break;
+
+            default:
+                cout << "Invalid choice!\n";
+        }
+
+    } while(choice != 4);
+
+    return 0;
+}
